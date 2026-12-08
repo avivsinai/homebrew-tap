@@ -4,35 +4,35 @@
 class Yoetz < Formula
   desc "Fast CLI-first LLM council, bundler, and multimodal gateway for coding agents"
   homepage "https://github.com/avivsinai/yoetz"
-  version "0.5.102"
+  version "0.5.103"
   license "MIT"
   depends_on "node"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.102/yoetz-x86_64-apple-darwin.tar.gz"
-      sha256 "34dc33ce70d3abde4b3f2da64d0e0f782bff3a7dd412fad864b63b569757dbeb"
+      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.103/yoetz-x86_64-apple-darwin.tar.gz"
+      sha256 "75103a89a095aea21224b6b0f50e1e5fda05b3bb7f5e5bd8d9c9b31794c11cae"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.102/yoetz-aarch64-apple-darwin.tar.gz"
-      sha256 "0bf7c78e166c5a92f132ea756bd7f88e384c4502d5d02e3b78e1b1772f72f3af"
+      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.103/yoetz-aarch64-apple-darwin.tar.gz"
+      sha256 "c0b94194dc0086c29b5328338c47b14337f34469ceffde95068eaf370a14e66f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.102/yoetz-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0eb83cddd66f5ae935a4e1baddf16d1ff4fb24187d7ca276524d02a1741b46be"
+      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.103/yoetz-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "70edfa06686a42b0a7a5129a47e1a076eb38656e0a2cac597f6cbc5fac0e9792"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.102/yoetz-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "48f3eebbd0b763294ad6e13e716d73834fb720135dfb17b4b4ee060f4af777fd"
+      url "https://github.com/avivsinai/yoetz/releases/download/v0.5.103/yoetz-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "85efeb0cdc3af842f6cfca53a8a7e5777d46ff0ec7f93e1209a2dbf10820cb4a"
     end
   end
 
   resource "chatgpt_native_extension" do
-    url "https://github.com/avivsinai/yoetz/releases/download/v0.5.102/yoetz-chatgpt-native-extension-0.5.102.zip"
-    sha256 "5e435b68369ae9e74d222c744d76e38c05198ce11057a645c59fd4c2d107d744"
+    url "https://github.com/avivsinai/yoetz/releases/download/v0.5.103/yoetz-chatgpt-native-extension-0.5.103.zip"
+    sha256 "7e3b1c065fff2e751220c0248475ce84b22830138a4e211f1981e78fe43d42de"
   end
 
   def install
