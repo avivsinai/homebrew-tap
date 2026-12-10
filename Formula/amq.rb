@@ -5,13 +5,13 @@
 class Amq < Formula
   desc "Agent Message Queue - file-based inter-agent messaging for Claude Code and Codex CLI"
   homepage "https://github.com/avivsinai/agent-message-queue"
-  version "0.248.0"
+  version "0.249.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.248.0/amq_0.248.0_darwin_amd64.tar.gz"
-      sha256 "91a38e1c246ad868606a705bd16c641e8db0c1650041c09a33424b60a07aa94e"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.249.0/amq_0.249.0_darwin_amd64.tar.gz"
+      sha256 "fb59f14fa4e2832e8656eb530b0515fdd079543ef5439851e8d38d13f78e9a71"
 
       define_method(:install) do
         bin.install "amq"
@@ -20,11 +20,12 @@ class Amq < Formula
         bin.install "amq-owner-sign"
         bin.install "amq-bridge"
         bin.install "amq-board"
+        bin.install "amq-chatwatch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.248.0/amq_0.248.0_darwin_arm64.tar.gz"
-      sha256 "e24c0c68d33b557113b522c32a6ed4cdf233c0ffdabdd9bdbd4186d92978dd23"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.249.0/amq_0.249.0_darwin_arm64.tar.gz"
+      sha256 "9b7cf2cc4e3f614211dcc7d9334d6be0f96e93772f6bfd95b0321d07bdb959a7"
 
       define_method(:install) do
         bin.install "amq"
@@ -33,14 +34,15 @@ class Amq < Formula
         bin.install "amq-owner-sign"
         bin.install "amq-bridge"
         bin.install "amq-board"
+        bin.install "amq-chatwatch"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.248.0/amq_0.248.0_linux_amd64.tar.gz"
-      sha256 "03a79da24c005b3cc76aa501be8d125936ecb94afd147ca24c13d2ebede9b6fd"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.249.0/amq_0.249.0_linux_amd64.tar.gz"
+      sha256 "1bade6cd5e22f8becb6a48acf6384842696c73379c9ae684d633dbe86a551c51"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -48,11 +50,12 @@ class Amq < Formula
         bin.install "amq-owner-sign"
         bin.install "amq-bridge"
         bin.install "amq-board"
+        bin.install "amq-chatwatch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.248.0/amq_0.248.0_linux_arm64.tar.gz"
-      sha256 "44e5799b6d6b0a056abe64c9783fc940bc98ba93538764aeaf8f92f062aba396"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.249.0/amq_0.249.0_linux_arm64.tar.gz"
+      sha256 "b9b2ec76bc654e6ec9612a7ef3d208cac433a0d66a157d9928e09b860d3095f8"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -60,6 +63,7 @@ class Amq < Formula
         bin.install "amq-owner-sign"
         bin.install "amq-bridge"
         bin.install "amq-board"
+        bin.install "amq-chatwatch"
       end
     end
   end
@@ -79,5 +83,6 @@ class Amq < Formula
     system "#{bin}/amq-owner-sign", "--version"
     system "#{bin}/amq-bridge", "--version"
     system "#{bin}/amq-board", "--version"
+    system "#{bin}/amq-chatwatch", "--version"
   end
 end
