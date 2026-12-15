@@ -5,21 +5,21 @@
 class BitbucketCli < Formula
   desc "CLI for Bitbucket Cloud - manage repos, PRs, and pipelines from the terminal"
   homepage "https://github.com/avivsinai/bitbucket-cli"
-  version "0.42.7"
+  version "0.42.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.7/bkt_0.42.7_darwin_x86_64.tar.gz"
-      sha256 "6e88ddabae03745d1513933ffcb750a03f5782ab0eb1e1ae202504e2e10a464b"
+      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.8/bkt_0.42.8_darwin_x86_64.tar.gz"
+      sha256 "c0b9f59b37806cafcc917cfb059a5698aa639934fd248022517148ab6f0432ca"
 
       define_method(:install) do
         bin.install "bkt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.7/bkt_0.42.7_darwin_arm64.tar.gz"
-      sha256 "f46e33262ab4d936c3049f5eaec1ef5b30e9e2a8e46d9884af1935686ec0f5dc"
+      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.8/bkt_0.42.8_darwin_arm64.tar.gz"
+      sha256 "02583b5d539c4d0079e9804544642edd810e9b397774d66470b733f3a6a0314d"
 
       define_method(:install) do
         bin.install "bkt"
@@ -29,15 +29,15 @@ class BitbucketCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.7/bkt_0.42.7_linux_x86_64.tar.gz"
-      sha256 "34fc18023bd43895ab585b177e8cf230f4c939a1a6530da63a6af96884cdf6d9"
+      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.8/bkt_0.42.8_linux_x86_64.tar.gz"
+      sha256 "0a13240a716e2ece10ffdbf842143fee2a7b9f978e7c8d4bb389e7e495b88361"
       define_method(:install) do
         bin.install "bkt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.7/bkt_0.42.7_linux_arm64.tar.gz"
-      sha256 "04c12e249131272b61bd93b0166dc3ccf38b063849dbcc6e8c8be447f25d2f71"
+      url "https://github.com/avivsinai/bitbucket-cli/releases/download/v0.42.8/bkt_0.42.8_linux_arm64.tar.gz"
+      sha256 "49a5ff37bd486d9035d0027c5d2d98565c3b50b44500240b20b8a5a4e70aef8c"
       define_method(:install) do
         bin.install "bkt"
       end
