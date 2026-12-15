@@ -5,21 +5,21 @@
 class Jk < Formula
   desc "CLI for Jenkins - GitHub CLI-style workflows for Jenkins controllers"
   homepage "https://github.com/avivsinai/jenkins-cli"
-  version "0.0.52"
+  version "0.0.53"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.52/jk_0.0.52_darwin_x86_64.tar.gz"
-      sha256 "8014b52bd5808dfb2b942e780b405565814fbeb23958eabd16800784a1df1f8b"
+      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.53/jk_0.0.53_darwin_x86_64.tar.gz"
+      sha256 "8ad1f2633a1698667f5db5b4982fd133ed7e6f3b24cc8d44484e98953c19738b"
 
       define_method(:install) do
         bin.install "jk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.52/jk_0.0.52_darwin_arm64.tar.gz"
-      sha256 "eb3b0da39b69a36804d7c5af35e1e97abc2fde5e174a2c0d1fddaedbbefc9464"
+      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.53/jk_0.0.53_darwin_arm64.tar.gz"
+      sha256 "13f912fb5ac329ac0434ab8bbd434b0b82f5d9441a7296fbde701d810ff3c77f"
 
       define_method(:install) do
         bin.install "jk"
@@ -29,15 +29,15 @@ class Jk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.52/jk_0.0.52_linux_x86_64.tar.gz"
-      sha256 "98202ab1d2108dff040bca06ecff625b7dd5d3e380784815d615fb629317b805"
+      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.53/jk_0.0.53_linux_x86_64.tar.gz"
+      sha256 "cc087327a072e3ac98236833a73566ae844ca9c9d2f488fd04ccbba36500e8f2"
       define_method(:install) do
         bin.install "jk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.52/jk_0.0.52_linux_arm64.tar.gz"
-      sha256 "114dca3d35085723e4a1d8404c6e948f8f29893eaf31753e228f64a54c2fbcc5"
+      url "https://github.com/avivsinai/jenkins-cli/releases/download/v0.0.53/jk_0.0.53_linux_arm64.tar.gz"
+      sha256 "573769e193a245679a9e203f6866202c2a1c6b907443108abc89b7cc354e7b1a"
       define_method(:install) do
         bin.install "jk"
       end
