@@ -5,13 +5,13 @@
 class Amq < Formula
   desc "Agent Message Queue - file-based inter-agent messaging for Claude Code and Codex CLI"
   homepage "https://github.com/avivsinai/agent-message-queue"
-  version "0.292.0"
+  version "0.293.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.292.0/amq_0.292.0_darwin_amd64.tar.gz"
-      sha256 "4408797afcb3ab92e6bec542c7c522aaa5e43d9afea29a341c6bbcd57380b060"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.293.0/amq_0.293.0_darwin_amd64.tar.gz"
+      sha256 "cf33fc604c70db76f1b68b491bacef3f669b57908da1a884c6f40f5cd91d57dc"
 
       define_method(:install) do
         bin.install "amq"
@@ -28,8 +28,8 @@ class Amq < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.292.0/amq_0.292.0_darwin_arm64.tar.gz"
-      sha256 "cfe7f23dfc98e7ed9d8e2fa09a7305ac5463e3ce40f71262f6425e9253d97312"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.293.0/amq_0.293.0_darwin_arm64.tar.gz"
+      sha256 "87880cd9250072da343debfe40f3f985f943503ed6c02e42d273ea3fdf803955"
 
       define_method(:install) do
         bin.install "amq"
@@ -49,8 +49,8 @@ class Amq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.292.0/amq_0.292.0_linux_amd64.tar.gz"
-      sha256 "ff7411504cc039211b73d8d589e3227c109ae841418e5ca793adbc7997727d67"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.293.0/amq_0.293.0_linux_amd64.tar.gz"
+      sha256 "35492c2e5acf349f74ede9831dd35f1149f685ba0d31a9ca4273dd5cc32132f6"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -66,8 +66,8 @@ class Amq < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.292.0/amq_0.292.0_linux_arm64.tar.gz"
-      sha256 "ce162235199fafeed92b7d9aec9cac78e940387c3d8a40c22d9e04f59d5c28fa"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.293.0/amq_0.293.0_linux_arm64.tar.gz"
+      sha256 "000874c4b74a08283521c2771f26f75e789cd834a94fc2d82a6d0e2584e48714"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -85,7 +85,7 @@ class Amq < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       After an upgrade, an amq-remote endpoint started by the old version keeps
       running it. Stop its `amq-remote up` (Ctrl-C, or SIGTERM to its pid) and
       run `amq-remote up --root <root>` again.
