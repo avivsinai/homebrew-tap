@@ -4,28 +4,28 @@
 class Shaon < Formula
   desc "Automate Hilanet attendance, payslips, salary, and reports for your own account"
   homepage "https://github.com/avivsinai/shaon"
-  version "0.15.0"
+  version "0.15.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/shaon/releases/download/v0.15.0/shaon-x86_64-apple-darwin.tar.gz"
-      sha256 "51e31108ce2e50c8cf4d073ae2687e0bd7a0b4d884f06bfa58f01eadb74eb4a3"
+      url "https://github.com/avivsinai/shaon/releases/download/v0.15.1/shaon-x86_64-apple-darwin.tar.gz"
+      sha256 "9624eeb421e02e9f40dddb933961850ad73e70781fad12f08510e643a1534aaa"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/shaon/releases/download/v0.15.0/shaon-aarch64-apple-darwin.tar.gz"
-      sha256 "ba4869e8cd3c1f4e08b379e69a52a347fe5b40782bd94c9acbd1d077accbc1d3"
+      url "https://github.com/avivsinai/shaon/releases/download/v0.15.1/shaon-aarch64-apple-darwin.tar.gz"
+      sha256 "479b5943d2af83748ced59061d5aa9cc88156ace4472abe7bfba084409f0bed1"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/shaon/releases/download/v0.15.0/shaon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7937aa2dca8eacb3819db0ce183d577a1b9b83ea87f9bb669e1fa129c1bcaeb5"
+      url "https://github.com/avivsinai/shaon/releases/download/v0.15.1/shaon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "08c0dcb96e6c62b4f4ebb0af6346b8a3fbd098f4c2ef0a3407c0487322ea9be1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/shaon/releases/download/v0.15.0/shaon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5d7104b5bde3cc7a24484d6a2be23e3f5aaec2fe8b6ca2e6b9e8d28f626711e0"
+      url "https://github.com/avivsinai/shaon/releases/download/v0.15.1/shaon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d20e3b1ff61eab88c59078c875fc2ee11ea15377f515ae9a5a22806c37064226"
     end
   end
 
