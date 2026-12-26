@@ -5,13 +5,13 @@
 class Sabx < Formula
   desc "Full-fidelity SABnzbd CLI"
   homepage "https://github.com/avivsinai/sabx"
-  version "0.1.17"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/sabx/releases/download/v0.1.17/sabx_0.1.17_darwin_x86_64.tar.gz"
-      sha256 "8ea6f8536e46196755f5e6c7242f6f60c18ee5d512863767e553639dc3748e14"
+      url "https://github.com/avivsinai/sabx/releases/download/v0.2.0/sabx_0.2.0_darwin_x86_64.tar.gz"
+      sha256 "c4c4cb904c62abd19524929d3e48aceea37ff6aa45f23e62f48120ed665a5e42"
 
       define_method(:install) do
         bin.install "sabx"
@@ -25,8 +25,8 @@ class Sabx < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/sabx/releases/download/v0.1.17/sabx_0.1.17_darwin_arm64.tar.gz"
-      sha256 "55e862bd88ce8cb936f8e69a07be507ddb195e67d61a00436cf4f86a52e6b8ef"
+      url "https://github.com/avivsinai/sabx/releases/download/v0.2.0/sabx_0.2.0_darwin_arm64.tar.gz"
+      sha256 "c43874a5dae9490c0121f4df8160671b34c98049f88bfe0edbf032c2e4cee1d5"
 
       define_method(:install) do
         bin.install "sabx"
@@ -43,8 +43,8 @@ class Sabx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/sabx/releases/download/v0.1.17/sabx_0.1.17_linux_x86_64.tar.gz"
-      sha256 "6560d67fcb5028c72f7dbd434c76224a9c830504e0d5e1316d61c47952dc72fa"
+      url "https://github.com/avivsinai/sabx/releases/download/v0.2.0/sabx_0.2.0_linux_x86_64.tar.gz"
+      sha256 "9dd1f623414edb835c414200edd49402d93411f5477ddf09743c60291646aa5a"
       define_method(:install) do
         bin.install "sabx"
         if OS.mac?
@@ -57,8 +57,8 @@ class Sabx < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/sabx/releases/download/v0.1.17/sabx_0.1.17_linux_arm64.tar.gz"
-      sha256 "418cc66d0416dd6559832453f6bd71f610183a3198131b2216e5bbabc6f23868"
+      url "https://github.com/avivsinai/sabx/releases/download/v0.2.0/sabx_0.2.0_linux_arm64.tar.gz"
+      sha256 "ff7d2152b29731d60a7be1e57bf2ab7899620da8d97bea16e30f0b951d537866"
       define_method(:install) do
         bin.install "sabx"
         if OS.mac?
