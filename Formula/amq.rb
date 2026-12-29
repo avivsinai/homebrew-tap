@@ -5,13 +5,13 @@
 class Amq < Formula
   desc "Agent Message Queue - file-based inter-agent messaging for Claude Code and Codex CLI"
   homepage "https://github.com/avivsinai/agent-message-queue"
-  version "0.311.0"
+  version "0.312.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.311.0/amq_0.311.0_darwin_amd64.tar.gz"
-      sha256 "3484dd2d7184724ec0ab7cc40cc173f7ae3e71b423bbbfee6665a25ff4a473b8"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.312.0/amq_0.312.0_darwin_amd64.tar.gz"
+      sha256 "56b098ba89c809383b4cf009dc2f29f7bee623097ad22ae881d3113394b86cd6"
 
       define_method(:install) do
         bin.install "amq"
@@ -22,14 +22,15 @@ class Amq < Formula
         bin.install "amq-board"
         bin.install "amq-chatwatch"
         bin.install "amq-zap"
+        bin.install "amq-link"
         on_macos do
           libexec.install "packaging/darwin/AMQ.app"
         end
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.311.0/amq_0.311.0_darwin_arm64.tar.gz"
-      sha256 "da6645057cb21b57c93e6b674f8e819929d52c2ddacee126fde3a69f7fd7375d"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.312.0/amq_0.312.0_darwin_arm64.tar.gz"
+      sha256 "1c016c8fc74b770f9ce71b3020fd3fd6d57caaa82933cba9246e5997ead089b5"
 
       define_method(:install) do
         bin.install "amq"
@@ -40,6 +41,7 @@ class Amq < Formula
         bin.install "amq-board"
         bin.install "amq-chatwatch"
         bin.install "amq-zap"
+        bin.install "amq-link"
         on_macos do
           libexec.install "packaging/darwin/AMQ.app"
         end
@@ -49,8 +51,8 @@ class Amq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.311.0/amq_0.311.0_linux_amd64.tar.gz"
-      sha256 "22991ac14aafbed82fbdd5800236fd4894e846d0194b8cc9eb7049231a691b7d"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.312.0/amq_0.312.0_linux_amd64.tar.gz"
+      sha256 "d2e70bff1fd3495e2373c8cd3fddde96b50d27ccec0e6ae8dad7a4a29c5939b1"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -60,14 +62,15 @@ class Amq < Formula
         bin.install "amq-board"
         bin.install "amq-chatwatch"
         bin.install "amq-zap"
+        bin.install "amq-link"
         on_macos do
           libexec.install "packaging/darwin/AMQ.app"
         end
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.311.0/amq_0.311.0_linux_arm64.tar.gz"
-      sha256 "c59fa9cf51c85a15a0cf42658b005214fd8c755004936715f84b032830aec951"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.312.0/amq_0.312.0_linux_arm64.tar.gz"
+      sha256 "085df59cc6e0da7f8f357db72cc54ed2c9eeff386cc3f3765ca256ad0514f0bc"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -77,6 +80,7 @@ class Amq < Formula
         bin.install "amq-board"
         bin.install "amq-chatwatch"
         bin.install "amq-zap"
+        bin.install "amq-link"
         on_macos do
           libexec.install "packaging/darwin/AMQ.app"
         end
@@ -89,6 +93,7 @@ class Amq < Formula
       After an upgrade, an amq-remote endpoint started by the old version keeps
       running it. Stop its `amq-remote up` (Ctrl-C, or SIGTERM to its pid) and
       run `amq-remote up --root <root>` again.
+      Restart a running `amq-link up` or `amq-link relay` the same way.
     EOS
   end
 
@@ -101,5 +106,6 @@ class Amq < Formula
     system "#{bin}/amq-board", "--version"
     system "#{bin}/amq-chatwatch", "--version"
     system "#{bin}/amq-zap", "--version"
+    system "#{bin}/amq-link", "--version"
   end
 end
