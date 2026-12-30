@@ -5,13 +5,13 @@
 class Amq < Formula
   desc "Agent Message Queue - file-based inter-agent messaging for Claude Code and Codex CLI"
   homepage "https://github.com/avivsinai/agent-message-queue"
-  version "0.318.0"
+  version "0.319.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.318.0/amq_0.318.0_darwin_amd64.tar.gz"
-      sha256 "c5be26c093c369b17008cca31151126f4d2c5983d44b7e88e26a65d6a52fa0c9"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.319.0/amq_0.319.0_darwin_amd64.tar.gz"
+      sha256 "86ef8b13cc215b623abdd4f54c0e606720893f21fbb9362ad5dcee6f83532b0f"
 
       define_method(:install) do
         bin.install "amq"
@@ -29,8 +29,8 @@ class Amq < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.318.0/amq_0.318.0_darwin_arm64.tar.gz"
-      sha256 "8828cff70b52f6388cc4e041910f48def05440d74eb5d979efee7dc7446754e4"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.319.0/amq_0.319.0_darwin_arm64.tar.gz"
+      sha256 "a8dedcd8368c95d846164e0c89a011f2a85414d3d44b5e32d581a3cb77b50f9c"
 
       define_method(:install) do
         bin.install "amq"
@@ -51,8 +51,8 @@ class Amq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.318.0/amq_0.318.0_linux_amd64.tar.gz"
-      sha256 "3f715b0e3d7ff6b10ba396a950c05daa7c1ec8e007bd38c5d5eb49951bf5d621"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.319.0/amq_0.319.0_linux_amd64.tar.gz"
+      sha256 "28bf237b941b5d67621692e411deca467086674ae73ea0ed6e1754258b5ab130"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
@@ -69,8 +69,8 @@ class Amq < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.318.0/amq_0.318.0_linux_arm64.tar.gz"
-      sha256 "9d5c9a501d385d289603ee30bbc2cc3594f5beaefbcb85525ff099c3f3519709"
+      url "https://github.com/avivsinai/agent-message-queue/releases/download/v0.319.0/amq_0.319.0_linux_arm64.tar.gz"
+      sha256 "021459eafae63da98f505490107b563ac31961f3046d0f1fd5eae9f1101ef7a2"
       define_method(:install) do
         bin.install "amq"
         bin.install "amq-acp"
